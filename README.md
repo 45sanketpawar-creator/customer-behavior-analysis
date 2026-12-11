@@ -146,4 +146,5 @@ customer-shopping-behavior-analysis/
 
 ## 👤 Author
 
-**Sanket**: BTech IT graduate, aspiring Data Analyst
+Hey, I'm Sanket Pawar An Aspiring Data analyst
+Connect with me [LinkedIn](https://www.linkedin.com/in/sanket-pawar-82344a43b)
