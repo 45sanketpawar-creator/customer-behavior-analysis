@@ -142,7 +142,7 @@ customer-shopping-behavior-analysis/
 
 1. Download `customer_shopping_behavior.csv` from this repo.
 2. In PostgreSQL (pgAdmin or `psql`), create a table for the data and import the CSV (pgAdmin: right-click the table → Import/Export, or use `COPY`).
-3. Run the queries in `business_queries.sql` to reproduce the results above.
+3. Run the queries in `customer_behavior_sql_queries.sql` to reproduce the results above.
 
 ## 👤 Author
 
